@@ -1,0 +1,24 @@
+# raw and derived participant-level data: never commit
+data/
+splits/
+results/participant_metrics/
+results/figures/
+*.mat
+*.npz
+*.npy
+*.parquet
+*.h5
+*.hdf5
+_export/
+*.zip
+
+# secrets
+.env
+*.pem
+*token*
+credentials*
+
+# tooling
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/

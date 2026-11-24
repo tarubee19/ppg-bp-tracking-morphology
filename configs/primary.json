@@ -1,0 +1,7 @@
+{
+ "seed": 20261212, "n_per_source": 1500, "max_eval": 200, "min_eval": 20, "k_primary": 3, "k_max": 30,
+ "gaps_min": [0, 5, 10], "gap_primary": 5, "adult_age": 18,
+ "limits": {"sbp": [60, 250], "dbp": [30, 150], "pp_min": 10},
+ "limits_strict": {"sbp": [80, 200], "dbp": [40, 120], "pp_min": 20},
+ "split": [0.6, 0.2, 0.2], "min_test_per_source": 300, "large_change": 10, "practical_gain": 1.0, "n_boot": 10000
+}

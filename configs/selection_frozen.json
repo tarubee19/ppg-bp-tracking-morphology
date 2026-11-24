@@ -1,0 +1,20 @@
+{
+ "time": "quad",
+ "time_val_mae": {
+  "linear": 14.469462990033565,
+  "quad": 14.468847408653973,
+  "log": 14.4702009707859
+ },
+ "family": "hgb",
+ "family_val_mae": {
+  "ridge": {
+   "M2": 14.132150647132848,
+   "M4": 12.962372794078338
+  },
+  "hgb": {
+   "M2": 13.601819729618677,
+   "M4": 11.593458019489303
+  }
+ },
+ "rule": "lowest validation M2+M4 mean participant MAE on delta SBP"
+}

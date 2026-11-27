@@ -1,0 +1,6 @@
+Model,MIMIC mean,MIMIC median,VitalDB mean,VitalDB median
+M0 zero change,6.97,5.57,10.40,8.00
+M1 calibration BP + time,6.58,5.67,8.21,7.36
+M2 + heart rate,6.37,5.38,7.86,6.95
+M3 + morphology (no heart rate),5.88,4.93,6.93,5.93
+M4 + heart rate + morphology,5.87,4.80,6.96,5.98

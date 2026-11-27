@@ -1,0 +1,7 @@
+,,0
+MIMIC,test,300
+MIMIC,train,900
+MIMIC,validation,300
+Vital,test,300
+Vital,train,900
+Vital,validation,300

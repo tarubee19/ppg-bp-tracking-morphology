@@ -1,0 +1,18 @@
+Check,Result,Note
+Subject-disjoint split,PASS,
+Calibration and evaluation from one case,PASS,held by construction and unit test
+Calibration precedes evaluation,PASS,minimum start-to-start 310 s
+Calibration and evaluation indices disjoint,PASS,
+Prior 50 absent from test,PASS,
+Calibration baseline recomputes,PASS,
+Delta target uses only current label and calibration,PASS,
+"No participant ID, case ID or source among features",PASS,
+Preprocessing fitted on training rows only,PASS,
+Selection frozen on validation before test metrics,PASS,
+Eligibility independent of model outcomes,PASS,
+Predictions unchanged with test labels and IDs hidden,PASS,
+Same seed reproduces predictions,PASS,
+Stored primary MAE reproduces,PASS,
+Zero-change predictor matches direct calculation,PASS,
+Randomized-label sanity test,PASS,"shuffled 16.61, constant 16.58, zero change 16.58"
+Released labels reproduced from ABP at released peak indices,PASS,"9,153 segments; max difference 8.5e-14 mmHg"

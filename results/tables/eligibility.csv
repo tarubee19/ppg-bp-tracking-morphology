@@ -1,0 +1,8 @@
+source,outcome,participants
+MIMIC,age_missing,1
+MIMIC,eligible,1532
+MIMIC,no_eligible_case,325
+MIMIC,single_segment,62
+Vital,eligible,1519
+Vital,no_eligible_case,198
+Vital,single_segment,59

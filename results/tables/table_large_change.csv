@@ -1,0 +1,3 @@
+Source,Participants with such changes,Segments,No change MAE,M2 MAE,M4 MAE,M2 direction correct,M4 direction correct
+MIMIC,294 of 300,"28,307",20.24,15.22,13.83,69.7%,77.9%
+VitalDB,300 of 300,"34,706",24.34,17.48,13.77,75.9%,84.6%
